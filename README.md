@@ -21,7 +21,7 @@ npm run preview
 ## Edit content
 
 - `src/data/profile.ts` contains contact links, the resume path, statistics, experience and certifications.
-- `src/data/projects.ts` contains project descriptions and optional `github` and `demo` URLs. Buttons remain unavailable until real URLs are supplied. IntelliMeet and SecureBox are marked as concepts because they appear in the brief and are absent from the resume.
+- `src/data/projects.ts` contains project descriptions and optional `github` and `demo` URLs. Buttons remain unavailable until real URLs are supplied. SecureBox is marked as a concept.
 - `src/data/skills.ts` contains the skill groups. Statistics default to counts of listed projects, technologies and certifications. Set overrides in `profile.stats` if needed.
 - Replace the PDF in `public/` and update its path in the profile to change the downloadable resume.
 - Edit `src/index.css` for styling. The ribbon can be regenerated with `python scripts/create-hero.py`.
