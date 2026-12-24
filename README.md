@@ -30,6 +30,3 @@ npm run preview
 
 The form validates inputs and opens a prefilled draft in the visitor’s email application. It does not send email or store submissions. Connect a backend or email service if direct delivery is needed.
 
-## Deploy to Vercel
-
-Import the repository into Vercel and select the Vite preset. The included `vercel.json` sets the build command to `npm run build` and output directory to `dist`. No environment variables are required.
